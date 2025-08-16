@@ -1,44 +1,191 @@
-# Mintlify Starter Kit
+# MovieBruh Documentation
 
-Use the starter kit to get your docs deployed and ready to customize.
+Comprehensive documentation for MovieBruh - the modern, community-driven platform for movie and TV show lovers to track, rate, review, and discuss their favorite titles.
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+## About MovieBruh
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
+MovieBruh is built with Next.js, TypeScript, and Tailwind CSS, offering a fast, responsive, and scalable experience optimized for both casual viewers and cinephiles. The platform provides everything needed to discover, track, discuss, and share your passion for entertainment.
 
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
+### Key Features
+
+- **🎬 Browse & Discover** - Explore movies and TV shows by category, trending, upcoming, top-rated, or genre
+- **📱 Detailed Title Pages** - Comprehensive information including synopsis, cast, crew, trailers, and related titles
+- **⭐ Ratings & Reviews** - Rate and write reviews, and read community opinions on any title
+- **💬 Community Discussions** - Join conversations, start polls, and share recommendations
+- **📚 Watchlist & Favorites** - Keep track of what you've watched, plan what to watch next, and mark favorites
+- **🏷️ Genres Hub** - Browse content by genres like action, comedy, drama, horror, and more
+- **📊 Global & Local Trends** - See what's trending worldwide or in specific regions
+- **👥 Community Features** - Follow other users, comment on reviews, and participate in discussions
+
+## Documentation Structure
+
+      {
+        "label": "Blog",
+        "href": "https://blog.moviebruh.com"
+      }
+This repository contains the complete documentation for MovieBruh, organized into logical sections:
+
+### Getting Started
+
+- **Welcome to MovieBruh** - Main introduction and platform overview
+- **Quick Start Guide** - Getting started with the platform
+- **Features Overview** - Comprehensive feature list and descriptions
+
+### User Guide
+
+- **Browse & Discover** - How to find and explore content
+- **Detailed Title Pages** - How to dive deep into individual titles
+- **Ratings & Reviews** - How to rate and review content
+- **Community Discussions** - How to participate in community conversations
+- **Watchlist & Favorites** - How to organize your content
+- **Genres Hub** - How to explore content by genre
+- **Global & Local Trends** - How to discover trending content
+
+### Community
+
+- **User Profiles** - How to create and manage your profile
+- **Following & Connections** - How to follow users and manage connections
+- **Community Engagement** - How to participate in community activities
+
+## Technology Stack
+
+- **Documentation Framework**: [Mintlify](https://mintlify.com/) - Modern documentation platform
+- **Content Format**: MDX - Markdown with React components
+- **Styling**: Custom CSS with Mintlify theming
+- **Deployment**: Automatic deployment via GitHub integration
 
 ## Development
 
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint) to preview your documentation changes locally. To install, use the following command:
+### Prerequisites
+
+- Node.js (version 16 or higher)
+- npm or yarn package manager
+
+### Local Development
+
+1. **Install the Mintlify CLI**:
+
+   ```bash
+   npm i -g mint
+   ```
+
+2. **Clone the repository**:
+
+   ```bash
+   git clone https://github.com/yourusername/moviebruh-docs.git
+   cd moviebruh-docs
+   ```
+
+3. **Start the development server**:
+
+   ```bash
+   mint dev
+   ```
+
+4. **View your local preview** at `http://localhost:3000`
+
+### Project Structure
 
 ```
-npm i -g mint
+moviebruh-docs/
+├── docs.json                 # Mintlify configuration
+├── index.mdx                 # Homepage
+├── quickstart.mdx            # Quick start guide
+├── features.mdx              # Features overview
+├── user-guide/               # User guide documentation
+│   ├── browse-discover.mdx
+│   ├── detailed-pages.mdx
+│   ├── ratings-reviews.mdx
+│   ├── discussions.mdx
+│   ├── watchlist-favorites.mdx
+│   ├── genres-hub.mdx
+│   └── trends.mdx
+├── community/                 # Community documentation
+│   ├── user-profiles.mdx
+│   ├── following.mdx
+│   └── engagement.mdx
+├── images/                    # Documentation images
+├── logo/                      # Brand assets
+└── README.md                 # This file
 ```
 
-Run the following command at the root of your documentation, where your `docs.json` is located:
+## Customization
 
-```
-mint dev
-```
+### Branding
 
-View your local preview at `http://localhost:3000`.
+The documentation uses MovieBruh's brand colors:
 
-## Publishing changes
+- **Primary**: #ff0033 (vibrant red)
+- **Light**: #ff4d6a (lighter red)
+- **Dark**: #cc0029 (darker red)
 
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
+### Configuration
 
-## Need help?
+Edit `docs.json` to customize:
 
-### Troubleshooting
+- Site name and description
+- Navigation structure
+- Color scheme
+- Logo and favicon
+- External links and social media
 
-- If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
-- If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
+## Publishing Changes
 
-### Resources
-- [Mintlify documentation](https://mintlify.com/docs)
-- [Mintlify community](https://mintlify.com/community)
+1. **Make your changes** to the documentation files
+2. **Commit and push** to the main branch
+3. **Automatic deployment** - Changes are deployed automatically via GitHub integration
+
+### GitHub App Integration
+
+Install the Mintlify GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to enable automatic deployments.
+
+## Contributing
+
+We welcome contributions to improve the MovieBruh documentation:
+
+1. **Fork the repository**
+2. **Create a feature branch** (`git checkout -b feature/amazing-feature`)
+3. **Make your changes** and test locally
+4. **Commit your changes** (`git commit -m 'Add amazing feature'`)
+5. **Push to the branch** (`git push origin feature/amazing-feature`)
+6. **Open a Pull Request**
+
+### Documentation Standards
+
+- Use clear, concise language
+- Include practical examples
+- Follow the established structure and formatting
+- Test all links and code examples
+- Ensure content is accessible and inclusive
+
+## Troubleshooting
+
+### Common Issues
+
+- **Dev environment not running**: Run `mint update` to ensure you have the latest CLI version
+- **404 errors**: Make sure you're running in a folder with a valid `docs.json`
+- **Styling issues**: Check that all custom CSS is properly formatted
+- **Navigation problems**: Verify the `docs.json` structure is correct
+
+### Getting Help
+
+- **Mintlify Documentation**: [https://mintlify.com/docs](https://mintlify.com/docs)
+- **Mintlify Community**: [https://mintlify.com/community](https://mintlify.com/community)
+- **MovieBruh Support**: [support@moviebruh.com](mailto:support@moviebruh.com)
+
+## License
+
+This documentation is part of the MovieBruh project. Please refer to the main project license for usage terms.
+
+## Links
+
+- **Live Documentation**: [https://docs.moviebruh.com](https://docs.moviebruh.com)
+- **Main Platform**: [https://moviebruh.com](https://moviebruh.com)
+- **GitHub Repository**: [https://github.com/yourusername/moviebruh](https://github.com/yourusername/moviebruh)
+- **Community Discord**: [https://discord.gg/moviebruh](https://discord.gg/moviebruh)
+
+---
+
+**Happy documenting! 📚**
+
+Help us make MovieBruh the best platform for movie and TV show enthusiasts by contributing to our documentation.
